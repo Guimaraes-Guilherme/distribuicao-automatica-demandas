@@ -59,4 +59,4 @@ O repositório demonstra a etapa de filtro e distribuição. O gatilho da pasta 
 
 ## Autor
 
-Guilherme Guimarães Damasceno, com apoio do time de dados no projeto original.
+Guilherme Guimarães Damasceno.
